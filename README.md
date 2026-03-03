@@ -23,3 +23,35 @@ O foco atual é:
 ## 🏗️ Arquitetura
 
 O projeto foi organizado utilizando separação por camadas:
+
+---
+
+## 🔥 Status do Projeto
+
+🟡 Em desenvolvimento  
+🧪 Uso para testes e estudo  
+🏗️ Estrutura preparada para expansão  
+
+---
+
+## 📚 Finalidade
+
+Este projeto foi criado para:
+
+- Estudo do protocolo PMS
+- Testes de homologação
+- Simulação de validação estrutural
+- Evolução futura para ferramenta mais robusta
+
+---
+
+## 📌 Observação
+
+Este projeto não possui vínculo oficial com fabricantes ou fornecedores da central.  
+É uma ferramenta independente para fins educacionais e de teste.
+
+---
+
+## 👨‍💻 Autor
+
+Projeto desenvolvido para estudo e experimentação de integração PMS.
